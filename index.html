@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Links</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins,sans-serif;
+}
+
+body{
+overflow:hidden;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+background:#000;
+}
+
+/* Background Video */
+
+video{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+object-fit:cover;
+z-index:-2;
+}
+
+.overlay{
+position:fixed;
+inset:0;
+background:rgba(0,0,0,.55);
+backdrop-filter:blur(3px);
+z-index:-1;
+}
+
+.card{
+
+width:370px;
+padding:35px;
+border-radius:30px;
+
+background:rgba(255,255,255,.08);
+backdrop-filter:blur(18px);
+
+border:1px solid rgba(255,255,255,.15);
+
+box-shadow:0 20px 60px rgba(0,0,0,.5);
+
+text-align:center;
+
+color:white;
+
+animation:fade 1.2s;
+
+}
+
+@keyframes fade{
+
+from{
+opacity:0;
+transform:translateY(30px);
+}
+
+to{
+opacity:1;
+transform:none;
+}
+
+}
+
+.profile{
+
+width:120px;
+height:120px;
+border-radius:50%;
+border:4px solid white;
+object-fit:cover;
+
+}
+
+h1{
+
+margin-top:15px;
+font-size:28px;
+
+}
+
+.bio{
+
+margin:10px 0 30px;
+color:#ddd;
+font-size:15px;
+
+}
+
+.button{
+
+display:flex;
+align-items:center;
+justify-content:center;
+
+gap:12px;
+
+padding:17px;
+
+margin:15px 0;
+
+border-radius:18px;
+
+text-decoration:none;
+
+color:white;
+
+font-weight:600;
+
+transition:.3s;
+
+font-size:18px;
+
+}
+
+.button:hover{
+
+transform:translateY(-4px) scale(1.02);
+
+}
+
+.wa{
+
+background:#25D366;
+
+}
+
+.telegram{
+
+background:#229ED9;
+
+}
+
+.tinder{
+
+background:linear-gradient(45deg,#fd267a,#ff6036);
+
+}
+
+.footer{
+
+margin-top:20px;
+font-size:13px;
+color:#bbb;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<video autoplay muted loop playsinline>
+<source src="background.mp4" type="video/mp4">
+</video>
+
+<div class="overlay"></div>
+
+<div class="card">
+
+<img src="foto.jpg" class="profile">
+
+<h1>Valéria Bandeira</h1>
+
+<div class="bio">
+👇👇CONTATE-ME👇👇
+Olá, sou viúva e tenho dois filhos. Venha me conhecer melhor por aqui! 👇💕Converse comigo pelo💕👇
+</div>
+
+<a class="button wa"
+href="https://julia-915033.happy-talking.org/b/zrBJyEfxFzCdFK5pUF3z4R69">
+
+<i class="fab fa-whatsapp"></i>
+
+WhatsApp
+
+</a>
+
+<a class="button telegram"
+href="https://vicky-55428.happy-talking.org/b/XEVDoIbGyxiWujpmGKAWX28j24ns">
+
+<i class="fab fa-telegram"></i>
+
+Telegram
+
+</a>
+
+<a class="button tinder"
+href="https://ava-641422.happy-talking.org/b/EzvRtmL59RoEIOEYtGr2">
+
+<i class="fas fa-fire"></i>
+
+Tinder
+
+</a>
+
+<div class="footer">
+© 2026
+</div>
+
+</div>
+
+</body>
+</html>
